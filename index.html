@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoHuella-Perú – Movilidad y Desplazamientos</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a href="#contenido-principal" class="skip-link">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-badge" aria-hidden="true">EH</span>
+        <span>EcoHuella-Perú</span>
+      </div>
+      <nav aria-label="Navegación entre vistas">
+        <ul class="nav-list">
+          <li><a href="index.html" aria-current="page">Movilidad</a></li>
+          <li><a href="habitos.html">Hábitos</a></li>
+          <li><a href="accesible.html">Consulta y Privacidad</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido-principal" class="container">
+    <section class="hero-bar" aria-labelledby="titulo-movilidad">
+      <div>
+        <h1 id="titulo-movilidad">Casa → Campus · Hoy</h1>
+        <p class="subtitle">Compara el impacto ambiental, costo y seguridad de tus opciones de traslado</p>
+      </div>
+      <div class="tabs-inline">
+        <a href="index.html" class="tab-pill active">Movilidad</a>
+        <a href="habitos.html" class="tab-pill">Rutas y Metas</a>
+      </div>
+    </section>
+
+    <div class="grid-two">
+      <article class="card" aria-labelledby="ruta-bus">
+        <div class="card-header">
+          <h2 id="ruta-bus">Bus / Auto particular</h2>
+          <span class="tag-ai">Mayor huella</span>
+        </div>
+        <p class="metric-main">Impacto estimado: <strong>2.4 kg CO₂</strong> por trayecto</p>
+        <div class="badges-row">
+          <span class="badge-info">Tiempo: <strong>45 min</strong></span>
+          <span class="badge-info">Costo: <strong>S/ 3.20</strong></span>
+          <span class="badge-info">Tráfico: <strong>Congestionado</strong></span>
+        </div>
+        <div class="actions-row">
+          <button type="button" class="btn-secondary btn-registrar-viaje" data-viaje="Bus / Auto particular (2.4 kg CO₂)">Registrar este viaje</button>
+        </div>
+      </article>
+
+      <article class="card" aria-labelledby="ruta-bici">
+        <div class="card-header">
+          <h2 id="ruta-bici">Bicicleta / Caminata</h2>
+          <span class="tag-ai">Sugerido por IA · Menor huella</span>
+        </div>
+        <p class="metric-main">Impacto estimado: <strong>0.2 kg CO₂</strong> (Ahorras 2.2 kg CO₂)</p>
+        <div class="badges-row">
+          <span class="badge-info">Ciclovía: <strong>Habilitada y segura</strong></span>
+          <span class="badge-info">Estacionamientos libres: <strong>18</strong></span>
+          <span class="badge-info">Esfuerzo: <strong>Medio</strong></span>
+          <span class="badge-info">Costo: <strong>S/ 0.00</strong></span>
+        </div>
+        <div class="actions-row">
+          <button type="button" class="btn-primary btn-registrar-viaje" data-viaje="Bicicleta / Caminata (0.2 kg CO₂)">Elegir y registrar ruta</button>
+          <button type="button" class="btn-secondary btn-motivo-ia" aria-expanded="false">¿Por qué se sugiere?</button>
+        </div>
+        <p class="detalle-oculto" hidden>
+          Sugerido por IA porque el trayecto cuenta con ciclovía conectada, 18 espacios disponibles en biciestación del campus y menor emisión frente al transporte motorizado.
+        </p>
+      </article>
+    </div>
+
+    <div id="estado-registro-viaje" class="status-box" role="status" aria-live="polite">
+      Estado: Aún no registras un viaje hoy. Elige una opción para guardar tu huella de traslado.
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">EcoHuella-Perú · Sostenibilidad en la Comunidad Universitaria</div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
