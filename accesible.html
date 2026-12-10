@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoHuella-Perú – Consulta Calmada y Privacidad</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a href="#contenido-principal" class="skip-link">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-badge" aria-hidden="true">EH</span>
+        <span>EcoHuella-Perú</span>
+      </div>
+      <nav aria-label="Navegación entre vistas">
+        <ul class="nav-list">
+          <li><a href="index.html">Movilidad</a></li>
+          <li><a href="habitos.html">Hábitos</a></li>
+          <li><a href="accesible.html" aria-current="page">Consulta y Privacidad</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido-principal" class="container">
+    <section class="accessibility-bar" aria-label="Controles de lectura y contraste">
+      <span class="bar-label">Ajustes de lectura:</span>
+      <div class="actions-row">
+        <button type="button" id="btn-font-dec" class="btn-secondary" aria-label="Reducir tamaño de texto">A-</button>
+        <button type="button" id="btn-font-inc" class="btn-secondary" aria-label="Aumentar tamaño de texto">A+</button>
+        <button type="button" id="btn-contrast" class="btn-secondary" aria-pressed="false">Alto contraste</button>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="titulo-calma">
+      <h1 id="titulo-calma">Consulta tu huella con calma y sin tecnicismos</h1>
+      <p class="subtitle">Explicaciones claras en palabras cotidianas, sin gráficos difíciles ni cálculos complejos.</p>
+
+      <div class="status-box">
+        <strong>¿Qué es la huella de carbono?</strong> Es la cantidad de gases que calientan el planeta y que se generan al viajar, usar energía o consumir productos. Se mide en <strong>kg de CO₂</strong> (kilogramos de dióxido de carbono equivalente).
+      </div>
+
+      <div class="actions-row" style="margin-top: 0.9rem;">
+        <button type="button" id="btn-glosario-eco" class="btn-secondary" aria-expanded="false">Ver glosario sencillo</button>
+      </div>
+      <p id="texto-glosario-eco" class="detalle-oculto" hidden>
+        <strong>kg CO₂:</strong> Unidad que resume cuánto aporta una actividad al calentamiento global. Por ejemplo, ir en bicicleta en vez de auto reduce esa carga diaria.
+      </p>
+    </section>
+
+    <section class="card" aria-labelledby="titulo-pasos">
+      <h2 id="titulo-pasos">Registro guiado en 3 pasos simples</h2>
+      <div class="checklist-simple">
+        <label class="checkbox-large" for="paso-1">
+          <input type="checkbox" id="paso-1" checked>
+          <span>Paso 1: Transporte principal revisado</span>
+        </label>
+        <label class="checkbox-large" for="paso-2">
+          <input type="checkbox" id="paso-2" checked>
+          <span>Paso 2: Consumo de energía en casa revisado</span>
+        </label>
+        <label class="checkbox-large" for="paso-3">
+          <input type="checkbox" id="paso-3">
+          <span>Paso 3: Alimentación semanal revisada</span>
+        </label>
+      </div>
+      <div class="actions-row">
+        <button type="button" id="btn-guardar-pasos" class="btn-primary">Guardar avances</button>
+      </div>
+      <p id="confirmacion-pasos" class="helper-text" role="status" aria-live="polite">
+        Estado actual: Tus pasos marcados están listos para guardarse.
+      </p>
+    </section>
+
+    <section class="card" aria-labelledby="titulo-privacidad-eco">
+      <h2 id="titulo-privacidad-eco">Privacidad y uso de tus datos</h2>
+      <label class="checkbox-large" for="check-privacidad-eco">
+        <input type="checkbox" id="check-privacidad-eco" checked>
+        <span>Mantener mis datos de transporte, energía y alimentación <strong>solo en mi perfil personal</strong>.</span>
+      </label>
+      <div class="actions-row">
+        <button type="button" id="btn-acceso-datos" class="btn-secondary" aria-expanded="false">¿Quién puede acceder a mis datos?</button>
+      </div>
+      <p id="texto-acceso-datos" class="detalle-oculto" hidden>
+        Solo tú ves tu registro personal y tus metas. No se comparten datos individuales con terceros ni se usan para decisiones automáticas sin tu permiso.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">EcoHuella-Perú · Sostenibilidad en la Comunidad Universitaria</div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
