@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoHuella-Perú – Hábitos y Presupuesto</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a href="#contenido-principal" class="skip-link">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-badge" aria-hidden="true">EH</span>
+        <span>EcoHuella-Perú · Hábitos</span>
+      </div>
+      <nav aria-label="Navegación entre vistas">
+        <ul class="nav-list">
+          <li><a href="index.html">Movilidad</a></li>
+          <li><a href="habitos.html" aria-current="page">Hábitos</a></li>
+          <li><a href="accesible.html">Consulta y Privacidad</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido-principal" class="container">
+    <section class="card" aria-labelledby="titulo-habitos">
+      <h1 id="titulo-habitos">Hábitos sostenibles según tu presupuesto y rutina</h1>
+      <p class="subtitle">Filtra acciones para revisar en descansos entre clases y decide cuáles sumar a tus metas.</p>
+
+      <form id="form-filtros-habitos" class="filters-grid">
+        <div class="field-group">
+          <label for="filtro-presupuesto">Impacto en presupuesto</label>
+          <select id="filtro-presupuesto">
+            <option value="todos">Todos</option>
+            <option value="ahorro">Ahorra dinero o costo S/ 0</option>
+          </select>
+        </div>
+
+        <div class="field-group">
+          <label for="filtro-tiempo">Tiempo de consulta / aplicación</label>
+          <select id="filtro-tiempo">
+            <option value="todos">Todos</option>
+            <option value="rapido">Rápido (en descansos de clase)</option>
+          </select>
+        </div>
+
+        <div class="field-group">
+          <label for="filtro-impacto">Impacto ambiental</label>
+          <select id="filtro-impacto">
+            <option value="todos">Todos</option>
+            <option value="alto">Reducción destacada</option>
+          </select>
+        </div>
+      </form>
+      <p id="resumen-habitos" class="helper-text" role="status" aria-live="polite">Mostrando 2 hábitos recomendados.</p>
+    </section>
+
+    <section class="cards-stack" aria-label="Hábitos recomendados">
+      <article class="card habito-item" data-presupuesto="ahorro" data-tiempo="rapido" data-impacto="alto">
+        <div class="card-header">
+          <h2>Reducir consumo de carne roja 2 veces por semana</h2>
+          <span class="tag-ai">Sugerido por IA</span>
+        </div>
+        <div class="badges-row">
+          <span class="badge-info">Ahorro mensual: <strong>S/ 45.00</strong></span>
+          <span class="badge-info">Reducción estimada: <strong>-18 kg CO₂ / mes</strong></span>
+          <span class="badge-info">Rutina: <strong>Compatible con comedor/vianda</strong></span>
+        </div>
+        <div class="actions-row">
+          <button type="button" class="btn-primary btn-agregar-meta" data-meta="Reducir carne roja 2x/sem">Agregar a mis metas</button>
+          <button type="button" class="btn-secondary btn-toggle-habito" aria-expanded="false">¿Por qué este hábito?</button>
+        </div>
+        <p class="detalle-oculto" hidden>
+          Se sugiere por su alto impacto en emisiones alimentarias y porque reduce el gasto semanal en comidas sin requerir equipamiento adicional.
+        </p>
+      </article>
+
+      <article class="card habito-item" data-presupuesto="ahorro" data-tiempo="rapido" data-impacto="alto">
+        <div class="card-header">
+          <h2>Apagar cargadores y equipos en espera al salir</h2>
+          <span class="tag-ai">Sugerido por IA</span>
+        </div>
+        <div class="badges-row">
+          <span class="badge-info">Costo adicional: <strong>S/ 0.00</strong></span>
+          <span class="badge-info">Reducción estimada: <strong>-8 kg CO₂ / mes</strong></span>
+          <span class="badge-info">Tiempo: <strong>30 segundos al salir</strong></span>
+        </div>
+        <div class="actions-row">
+          <button type="button" class="btn-primary btn-agregar-meta" data-meta="Apagar equipos en espera">Agregar a mis metas</button>
+          <button type="button" class="btn-secondary btn-toggle-habito" aria-expanded="false">¿Por qué este hábito?</button>
+        </div>
+        <p class="detalle-oculto" hidden>
+          Ideal para aplicar en pausas cortas entre clases o al salir de casa sin alterar tus horarios.
+        </p>
+      </article>
+    </section>
+
+    <div id="estado-metas" class="status-box" role="status" aria-live="polite">
+      Metas seleccionadas por ti: Ninguna aún. Tú decides qué metas activar.
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">EcoHuella-Perú · Sostenibilidad en la Comunidad Universitaria</div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
